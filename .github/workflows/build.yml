@@ -28,13 +28,13 @@ jobs:
         uses: android-actions/setup-android@v3
         with:
           accept-android-sdk-licenses: true
-          log-accepted-android-sdk-licenses: false
+          packages: |
+            platform-tools
 
       - name: Install Required Android SDK, NDK & CMake Packages
         run: |
           yes | sdkmanager --licenses > /dev/null 2>&1 || true
           sdkmanager \
-            "platform-tools" \
             "platforms;android-37" \
             "ndk;27.2.12479018" \
             "cmake;3.31.5"
@@ -76,13 +76,13 @@ jobs:
         uses: android-actions/setup-android@v3
         with:
           accept-android-sdk-licenses: true
-          log-accepted-android-sdk-licenses: false
+          packages: |
+            platform-tools
 
       - name: Install Required Android SDK, NDK & CMake Packages
         run: |
           yes | sdkmanager --licenses > /dev/null 2>&1 || true
           sdkmanager \
-            "platform-tools" \
             "platforms;android-37" \
             "ndk;27.2.12479018" \
             "cmake;3.31.5"
@@ -122,13 +122,13 @@ jobs:
         uses: android-actions/setup-android@v3
         with:
           accept-android-sdk-licenses: true
-          log-accepted-android-sdk-licenses: false
+          packages: |
+            platform-tools
 
       - name: Install Required Android SDK, NDK & CMake Packages
         run: |
           yes | sdkmanager --licenses > /dev/null 2>&1 || true
           sdkmanager \
-            "platform-tools" \
             "platforms;android-37" \
             "ndk;27.2.12479018" \
             "cmake;3.31.5"
