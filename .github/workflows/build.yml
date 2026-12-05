@@ -35,7 +35,8 @@ jobs:
         run: |
           yes | sdkmanager --licenses > /dev/null 2>&1 || true
           sdkmanager \
-            "platforms;android-36" \
+            "platforms;android-37" \
+            "build-tools;37.0.0" \
             "ndk;27.2.12479018" \
             "cmake;3.31.5"
 
@@ -83,7 +84,8 @@ jobs:
         run: |
           yes | sdkmanager --licenses > /dev/null 2>&1 || true
           sdkmanager \
-            "platforms;android-36" \
+            "platforms;android-37" \
+            "build-tools;37.0.0" \
             "ndk;27.2.12479018" \
             "cmake;3.31.5"
 
@@ -129,7 +131,8 @@ jobs:
         run: |
           yes | sdkmanager --licenses > /dev/null 2>&1 || true
           sdkmanager \
-            "platforms;android-36" \
+            "platforms;android-37" \
+            "build-tools;37.0.0" \
             "ndk;27.2.12479018" \
             "cmake;3.31.5"
 
