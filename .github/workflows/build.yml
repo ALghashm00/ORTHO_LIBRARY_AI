@@ -24,16 +24,20 @@ jobs:
           java-version: '21'
           cache: 'gradle'
 
-      - name: Setup Android SDK, NDK & CMake
+      - name: Setup Android SDK
         uses: android-actions/setup-android@v3
         with:
           accept-android-sdk-licenses: true
-          packages: |
-            platform-tools
-            platforms;android-37
-            build-tools;35.0.0
-            ndk;27.2.12479018
-            cmake;3.31.5
+          log-accepted-android-sdk-licenses: false
+
+      - name: Install Required Android SDK, NDK & CMake Packages
+        run: |
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          sdkmanager \
+            "platform-tools" \
+            "platforms;android-37" \
+            "ndk;27.2.12479018" \
+            "cmake;3.31.5"
 
       - name: Grant execute permission for gradlew
         run: chmod +x ./gradlew
@@ -68,16 +72,20 @@ jobs:
           java-version: '21'
           cache: 'gradle'
 
-      - name: Setup Android SDK, NDK & CMake
+      - name: Setup Android SDK
         uses: android-actions/setup-android@v3
         with:
           accept-android-sdk-licenses: true
-          packages: |
-            platform-tools
-            platforms;android-37
-            build-tools;35.0.0
-            ndk;27.2.12479018
-            cmake;3.31.5
+          log-accepted-android-sdk-licenses: false
+
+      - name: Install Required Android SDK, NDK & CMake Packages
+        run: |
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          sdkmanager \
+            "platform-tools" \
+            "platforms;android-37" \
+            "ndk;27.2.12479018" \
+            "cmake;3.31.5"
 
       - name: Grant execute permission for gradlew
         run: chmod +x ./gradlew
@@ -110,16 +118,20 @@ jobs:
           java-version: '21'
           cache: 'gradle'
 
-      - name: Setup Android SDK, NDK & CMake
+      - name: Setup Android SDK
         uses: android-actions/setup-android@v3
         with:
           accept-android-sdk-licenses: true
-          packages: |
-            platform-tools
-            platforms;android-37
-            build-tools;35.0.0
-            ndk;27.2.12479018
-            cmake;3.31.5
+          log-accepted-android-sdk-licenses: false
+
+      - name: Install Required Android SDK, NDK & CMake Packages
+        run: |
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          sdkmanager \
+            "platform-tools" \
+            "platforms;android-37" \
+            "ndk;27.2.12479018" \
+            "cmake;3.31.5"
 
       - name: Grant execute permission for gradlew
         run: chmod +x ./gradlew
