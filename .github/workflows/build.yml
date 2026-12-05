@@ -42,14 +42,17 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x ./gradlew
 
-      - name: Build Release APK
+      - name: List Gradle Tasks in :app
+        run: ./gradlew :app:tasks --no-daemon
+
+      - name: Build APK
         run: ./gradlew :app:assembleRelease --no-daemon
 
-      - name: Upload Release APK
+      - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: ortho-library-ai-release
-          path: app/build/outputs/apk/release/*.apk
+          path: app/build/outputs/apk/**/*.apk
           if-no-files-found: ignore
           retention-days: 30
 
